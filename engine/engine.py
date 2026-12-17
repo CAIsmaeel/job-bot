@@ -262,7 +262,7 @@ def _browser_headers(profile, url=None, is_api=False):
         hdr["Sec-Fetch-Mode"] = "navigate"
         hdr["Sec-Fetch-Site"] = "none"
         hdr["Sec-Fetch-User"] = "?1"
-    return hdr
+  return hdr
   def _make_session(profile):
     imp = profile[0]
     if HAS_CFFI:
@@ -571,7 +571,7 @@ def _safe_json(r):
 def clean(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
     return re.sub(r"\s+", " ", s.replace("<![CDATA[", "").replace("]]>", "")).strip()
-      # ---------------- discovery ----------------
+# ---------------- discovery ----------------
 _BAD_EF_HOSTS = ("qa-sandbox", "-sandbox", "-dev.", "-staging.", "sandbox.eightfold")
 _BAD_GH_TOKENS = {"embed", "stage", "static", "assets", "api", "careers", "jobs", "js", "css", "v1", "cdn", "www", "test"}
 
@@ -866,7 +866,7 @@ def a_oracle(c):
         raise RuntimeError(f"BLOCKED:{blocked}")
     if not out and loc and not c.get("loc_tried"):
         return a_oracle(dict(c, loc="", loc_tried=True))
-    return out
+  return out
   def a_smartrecruiters(c):
     out, ids = [], set()
     for term in TERMS:
@@ -1172,7 +1172,7 @@ def a_eightfold(c):
                 continue
         if not got and term == TERMS[0]:
             break
-    return out
+return out
 def a_jibe(c):
     """Jibe (iCIMS) career sites: <origin>/api/jobs returns JSON."""
     origin = re.sub(r":443$", "", c["origin"].rstrip("/"))
@@ -1475,7 +1475,7 @@ def a_sitemap(c):
                 out = _jsonld_jobs_all(rc.text)
         except Exception:
             pass
-    return out
+return out
   def a_adzuna(c):
     """Adzuna's official job search API (free key from developer.adzuna.com)."""
     aid, akey = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
@@ -1768,7 +1768,7 @@ def _jsonld_job(t):
         for x in (d if isinstance(d, list) else d.get("@graph", [d]) if isinstance(d, dict) else []):
             if isinstance(x, dict) and x.get("@type") == "JobPosting":
                 return x
-    return None
+  return None
   def fetch_detail(j):
     cfg = (CACHE.get(j["company"]) or {}).get("cfg") or {}
     plat, url, d = j.get("platform", ""), j.get("url") or "", {"text": ""}
@@ -1954,7 +1954,7 @@ def sample_post(jobs):
             pick.append(j)
         if len(pick) == 3:
             break
-    post_telegram(pick)
+post_telegram(pick)
             def main():
     os.makedirs(OUT, exist_ok=True)
     print(f"HTTP stack: curl_cffi={HAS_CFFI} | browser={PW_FLAVOR if ENABLE_BROWSER else 'off'} (cap={BROWSER_MAX_PAGES}) | proxy={'on' if PROXY_URL else 'off'} | unlocker={UNLOCKER_PROVIDER or 'off'} | flaresolverr={'on' if FLARESOLVERR_URL else 'off'}", flush=True)
