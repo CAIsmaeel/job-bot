@@ -825,7 +825,7 @@ def tg_send(tok, chat, text, button=None):
 
 # ---------------- Daily Close: one journal-entry quiz a day on the channel ----------------
 def post_daily_quiz(state):
-    """Same question as entry 4 of today's Daily Close in the simulator (index (day*5) % N, day = IST day number)."""
+    """One conceptual question a day from channel_quiz.json, in order, so nothing repeats until the whole bank is used."""
     tok, chat = os.environ.get("TG_CHANNEL_TOKEN"), os.environ.get("TG_CHANNEL_ID")
     if not (tok and chat):
         return
@@ -835,18 +835,21 @@ def post_daily_quiz(state):
     if hour < 8 or state.get("daily_posted") == key:
         return
     try:
-        E = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "daily_entries.json"), encoding="utf-8"))
+        E = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "channel_quiz.json"), encoding="utf-8"))
     except Exception as ex:
         print("daily quiz: no question file", ex)
         return
-    q = E[(day * 5) % len(E)]
-    data = {"chat_id": chat, "question": ("Daily Close: " + q["q"])[:300], "options": json.dumps([o[:100] for o in q["o"]]),
+    # walk the bank in order so no question repeats until every one has been used
+    i = int(state.get("quiz_i", 0)) % len(E)
+    q = E[i]
+    data = {"chat_id": chat, "question": (f"Finance concept of the day ({q.get('t', 'Finance')}): " + q["q"])[:300], "options": json.dumps([o[:100] for o in q["o"]]),
             "type": "quiz", "correct_option_id": q["k"], "explanation": q["why"][:200], "is_anonymous": "true"}
     try:
         r = requests.post(f"https://api.telegram.org/bot{tok}/sendPoll", timeout=T, data=data)
         print("daily quiz:", r.status_code, r.text[:120])
         if r.ok:
             state["daily_posted"] = key
+            state["quiz_i"] = i + 1
             if SIM_URL:
                 tg_send(tok, chat, "3 more questions and your streak are waiting in today's Daily Close. Free, no sign-up.",
                         ("Open today's Daily Close", SIM_URL.rstrip("/") + "/#daily"))

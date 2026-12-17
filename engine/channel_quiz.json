@@ -1,0 +1,1670 @@
+[
+ {
+  "t": "Payroll",
+  "q": "Employer contribution to the government-run EPF scheme is usually a:",
+  "o": [
+   "Bonus",
+   "Defined benefit plan",
+   "Defined contribution plan",
+   "Termination benefit"
+  ],
+  "k": 2,
+  "why": "The employer's obligation ends with paying the contribution."
+ },
+ {
+  "t": "Costing",
+  "q": "When output rises, fixed cost per unit:",
+  "o": [
+   "Rises",
+   "Becomes zero",
+   "Falls",
+   "Stays the same"
+  ],
+  "k": 2,
+  "why": "The same total is spread over more units."
+ },
+ {
+  "t": "Costing",
+  "q": "Opportunity cost is:",
+  "o": [
+   "An accounting entry",
+   "The cost already spent",
+   "The cheapest option",
+   "The benefit given up from the next best alternative"
+  ],
+  "k": 3,
+  "why": "It is relevant in decisions though never recorded in books."
+ },
+ {
+  "t": "Costing",
+  "q": "Marginal costing values closing stock at:",
+  "o": [
+   "Fixed cost only",
+   "Variable production cost only",
+   "Selling price",
+   "Full cost"
+  ],
+  "k": 1,
+  "why": "Fixed production overheads are charged to the period."
+ },
+ {
+  "t": "Audit",
+  "q": "Audit risk is made up of:",
+  "o": [
+   "Business risk and tax risk",
+   "Only fraud risk",
+   "Market risk",
+   "Inherent risk, control risk and detection risk"
+  ],
+  "k": 3,
+  "why": "The auditor can only change detection risk, through more or better testing."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under Ind AS 37, a possible obligation that depends on a future event is:",
+  "o": [
+   "Shown as an expense",
+   "Recognised as a provision",
+   "Disclosed in the notes, not recognised",
+   "Ignored completely"
+  ],
+  "k": 2,
+  "why": "A contingent liability is disclosed unless the chance of outflow is remote."
+ },
+ {
+  "t": "ERP",
+  "q": "Closing a posting period (OB52 in SAP) prevents:",
+  "o": [
+   "Creating users",
+   "Postings into that period",
+   "Viewing reports",
+   "Paying vendors"
+  ],
+  "k": 1,
+  "why": "It protects reported numbers from later changes."
+ },
+ {
+  "t": "Costing",
+  "q": "The P/V ratio is:",
+  "o": [
+   "Variable cost / sales",
+   "Fixed cost / sales",
+   "Contribution / sales",
+   "Profit / volume"
+  ],
+  "k": 2,
+  "why": "Also called the contribution margin ratio."
+ },
+ {
+  "t": "Accounting",
+  "q": "Tax depreciation is higher than book depreciation. This creates:",
+  "o": [
+   "No deferred tax",
+   "A current tax refund",
+   "A deferred tax liability",
+   "A deferred tax asset"
+  ],
+  "k": 2,
+  "why": "Less tax now, more tax later, so a liability."
+ },
+ {
+  "t": "Payroll",
+  "q": "Under Ind AS 19, a gratuity plan is usually a:",
+  "o": [
+   "Defined contribution plan",
+   "Defined benefit plan",
+   "Short-term benefit",
+   "Termination benefit"
+  ],
+  "k": 1,
+  "why": "The employer bears the risk, so an actuarial valuation is needed."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which concept assumes the business will continue operating in the foreseeable future?",
+  "o": [
+   "Prudence",
+   "Materiality",
+   "Going concern",
+   "Consistency"
+  ],
+  "k": 2,
+  "why": "Going concern is why assets are shown at cost less depreciation, not at break-up value."
+ },
+ {
+  "t": "Accounting",
+  "q": "Revenue for a service delivered over time is recognised:",
+  "o": [
+   "Progressively, as the work is performed",
+   "Only when the invoice is raised",
+   "Only at completion",
+   "When cash is collected"
+  ],
+  "k": 0,
+  "why": "Ind AS 115 uses a measure of progress for obligations satisfied over time."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which is needed before a provision is recognised under Ind AS 37?",
+  "o": [
+   "Only a reliable estimate",
+   "Only a lawyer's letter",
+   "Only a board decision",
+   "A present obligation, a probable outflow and a reliable estimate"
+  ],
+  "k": 3,
+  "why": "All three conditions must be met."
+ },
+ {
+  "t": "Costing",
+  "q": "A phone bill with fixed rental plus per-call charges is a:",
+  "o": [
+   "Variable cost",
+   "Sunk cost",
+   "Fixed cost",
+   "Semi-variable cost"
+  ],
+  "k": 3,
+  "why": "It has both a fixed and a variable part."
+ },
+ {
+  "t": "Accounting",
+  "q": "Insurance paid in advance for next year is shown as:",
+  "o": [
+   "An expense of this year",
+   "A current liability",
+   "Part of equity",
+   "A current asset (prepaid expense)"
+  ],
+  "k": 3,
+  "why": "The benefit is still to come, so it is an asset until the period it covers."
+ },
+ {
+  "t": "FP&A",
+  "q": "The payback method ignores:",
+  "o": [
+   "Risk completely",
+   "The initial investment",
+   "All cash flows",
+   "The time value of money and cash flows after payback"
+  ],
+  "k": 3,
+  "why": "It is simple but incomplete."
+ },
+ {
+  "t": "ERP",
+  "q": "In SAP, a company code is:",
+  "o": [
+   "A user ID",
+   "A cost center",
+   "A tax code",
+   "The smallest unit with its own balance sheet and P&L"
+  ],
+  "k": 3,
+  "why": "Usually one legal entity."
+ },
+ {
+  "t": "Accounting",
+  "q": "What does the prudence concept mean?",
+  "o": [
+   "Record every possible future gain",
+   "Value everything at market price",
+   "Ignore small amounts",
+   "Do not overstate assets or income, or understate liabilities or expenses"
+  ],
+  "k": 3,
+  "why": "Prudence means caution under uncertainty. It does not allow hidden reserves either."
+ },
+ {
+  "t": "GST",
+  "q": "On an advance received for services, GST is due:",
+  "o": [
+   "Never",
+   "When the advance is received",
+   "Only after the service ends",
+   "Only when the invoice is raised"
+  ],
+  "k": 1,
+  "why": "For services, receipt of advance triggers the time of supply."
+ },
+ {
+  "t": "ERP",
+  "q": "The GR/IR account is used to:",
+  "o": [
+   "Hold bank receipts",
+   "Record GST",
+   "Record salaries",
+   "Clear the gap between goods receipt and invoice receipt"
+  ],
+  "k": 3,
+  "why": "A balance on GR/IR shows goods received but not invoiced, or the reverse."
+ },
+ {
+  "t": "FP&A",
+  "q": "The cash conversion cycle is:",
+  "o": [
+   "Receivable days - inventory days",
+   "Revenue / cash",
+   "Payable days + inventory days",
+   "Inventory days + receivable days - payable days"
+  ],
+  "k": 3,
+  "why": "It shows how long cash is tied up in operations."
+ },
+ {
+  "t": "GST",
+  "q": "Supply of goods from Maharashtra to Karnataka attracts:",
+  "o": [
+   "No GST",
+   "CGST + SGST",
+   "IGST",
+   "Only SGST"
+  ],
+  "k": 2,
+  "why": "Inter-state supplies attract IGST."
+ },
+ {
+  "t": "GST",
+  "q": "Under reverse charge, who pays the GST to the government?",
+  "o": [
+   "The bank",
+   "The supplier",
+   "The transporter",
+   "The recipient"
+  ],
+  "k": 3,
+  "why": "The liability shifts to the buyer for notified supplies."
+ },
+ {
+  "t": "ERP",
+  "q": "An asset under construction collects:",
+  "o": [
+   "Depreciation",
+   "Salaries only",
+   "Costs until the asset is ready for use",
+   "Sales"
+  ],
+  "k": 2,
+  "why": "It is settled to a final asset, which is then depreciated."
+ },
+ {
+  "t": "Treasury",
+  "q": "A natural hedge means:",
+  "o": [
+   "Keeping cash at home",
+   "Holding gold",
+   "Matching foreign currency inflows with outflows",
+   "Buying insurance"
+  ],
+  "k": 2,
+  "why": "An exporter with USD costs is partly hedged."
+ },
+ {
+  "t": "FP&A",
+  "q": "ROCE is:",
+  "o": [
+   "EBITDA / debt",
+   "Revenue / assets",
+   "EBIT / capital employed",
+   "Net profit / equity"
+  ],
+  "k": 2,
+  "why": "It measures return on all long-term funds used."
+ },
+ {
+  "t": "Payroll",
+  "q": "Employer PF contribution is part of:",
+  "o": [
+   "Cost to company (CTC)",
+   "Take-home pay",
+   "Professional tax",
+   "Employee's deduction"
+  ],
+  "k": 0,
+  "why": "It is a cost to the employer, not deducted from the employee."
+ },
+ {
+  "t": "Audit",
+  "q": "Which audit evidence is generally most reliable?",
+  "o": [
+   "A photocopy",
+   "Evidence from independent external sources",
+   "An oral explanation from management",
+   "An internal email"
+  ],
+  "k": 1,
+  "why": "Independent and documentary evidence is stronger."
+ },
+ {
+  "t": "GST",
+  "q": "Input credit is generally blocked on:",
+  "o": [
+   "Office rent",
+   "Food and beverages for a staff party",
+   "Audit fees",
+   "Raw materials"
+  ],
+  "k": 1,
+  "why": "Section 17(5) of the CGST Act blocks credit on food and beverages, with limited exceptions."
+ },
+ {
+  "t": "Costing",
+  "q": "Labour efficiency variance is:",
+  "o": [
+   "(Standard rate - actual rate) x actual hours",
+   "(Standard hours for actual output - actual hours) x standard rate",
+   "Actual hours x actual rate",
+   "Idle hours x rate"
+  ],
+  "k": 1,
+  "why": "It shows whether workers took more or less time than standard."
+ },
+ {
+  "t": "GST",
+  "q": "CGST credit can never be used to pay:",
+  "o": [
+   "Interest",
+   "SGST or UTGST",
+   "IGST",
+   "CGST"
+  ],
+  "k": 1,
+  "why": "CGST credit can pay CGST and IGST, but not SGST."
+ },
+ {
+  "t": "Accounting",
+  "q": "A liability increases with a:",
+  "o": [
+   "Debit",
+   "Contra entry",
+   "Credit",
+   "Reversal"
+  ],
+  "k": 2,
+  "why": "Assets and expenses increase with debits; liabilities, equity and income with credits."
+ },
+ {
+  "t": "ERP",
+  "q": "Dunning in SAP means:",
+  "o": [
+   "Closing the year",
+   "Sending reminders to customers for overdue invoices",
+   "Running payroll",
+   "Paying vendors"
+  ],
+  "k": 1,
+  "why": "Dunning levels escalate as items get older."
+ },
+ {
+  "t": "Treasury",
+  "q": "A forward contract:",
+  "o": [
+   "Is only for exports",
+   "Locks an exchange rate for a future date",
+   "Is a type of loan",
+   "Removes all business risk"
+  ],
+  "k": 1,
+  "why": "It makes the rupee value of a future payment known now."
+ },
+ {
+  "t": "ERP",
+  "q": "A profit center is used to:",
+  "o": [
+   "Hold cash",
+   "Record taxes",
+   "Measure profitability of a segment such as a product line",
+   "Store vendor details"
+  ],
+  "k": 2,
+  "why": "It supports internal management reporting."
+ },
+ {
+  "t": "Costing",
+  "q": "In a make-or-buy decision, compare:",
+  "o": [
+   "Selling prices",
+   "Only the costs that change between the options",
+   "Historical costs",
+   "Full cost including fixed overhead"
+  ],
+  "k": 1,
+  "why": "Unavoidable fixed costs are irrelevant."
+ },
+ {
+  "t": "Accounting",
+  "q": "Cost of installing a new machine is:",
+  "o": [
+   "Capital expenditure",
+   "Revenue expenditure",
+   "A deferred liability",
+   "An administrative expense"
+  ],
+  "k": 0,
+  "why": "Costs to bring an asset to working condition are capitalised."
+ },
+ {
+  "t": "ERP",
+  "q": "A cost center collects costs by:",
+  "o": [
+   "Customer",
+   "Bank account",
+   "Department or area of responsibility",
+   "Product only"
+  ],
+  "k": 2,
+  "why": "For example, HR or the Mumbai office."
+ },
+ {
+  "t": "Accounting",
+  "q": "Ind AS 109 measures impairment of trade receivables using:",
+  "o": [
+   "The expected credit loss model",
+   "A fixed 5% of receivables",
+   "Nothing until the customer goes bankrupt",
+   "Only actual bad debts"
+  ],
+  "k": 0,
+  "why": "Expected losses are provided upfront. A simplified approach with a provision matrix is allowed."
+ },
+ {
+  "t": "Audit",
+  "q": "A qualified audit opinion is given when misstatements are:",
+  "o": [
+   "Material and pervasive",
+   "Material but not pervasive",
+   "Trivial",
+   "Absent"
+  ],
+  "k": 1,
+  "why": "Pervasive material misstatement leads to an adverse opinion."
+ },
+ {
+  "t": "GST",
+  "q": "The place of supply decides:",
+  "o": [
+   "The GST rate",
+   "The HSN code",
+   "Whether IGST or CGST + SGST applies",
+   "The due date"
+  ],
+  "k": 2,
+  "why": "If supplier location and place of supply are in different states, it is inter-state."
+ },
+ {
+  "t": "GST",
+  "q": "A composition scheme dealer:",
+  "o": [
+   "Must file monthly GSTR-1",
+   "Pays GST at 18%",
+   "Can charge GST on invoices",
+   "Cannot claim input tax credit"
+  ],
+  "k": 3,
+  "why": "Composition dealers pay tax at a low flat rate and cannot collect tax or claim credit."
+ },
+ {
+  "t": "GST",
+  "q": "HSN codes classify:",
+  "o": [
+   "Goods",
+   "Banks",
+   "Taxpayers",
+   "Services only"
+  ],
+  "k": 0,
+  "why": "Services use SAC codes."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under Ind AS 16, an aircraft's engine and body have different lives. You should:",
+  "o": [
+   "Depreciate each significant part separately",
+   "Expense the engine at once",
+   "Depreciate the whole aircraft over the longest life",
+   "Not depreciate the aircraft"
+  ],
+  "k": 0,
+  "why": "This is the component approach in Ind AS 16."
+ },
+ {
+  "t": "Costing",
+  "q": "Activity-based costing assigns overheads using:",
+  "o": [
+   "Labour hours only",
+   "Equal shares",
+   "Cost drivers of activities",
+   "Sales value"
+  ],
+  "k": 2,
+  "why": "For example, number of set-ups or number of orders."
+ },
+ {
+  "t": "Accounting",
+  "q": "Depreciation is best described as:",
+  "o": [
+   "The fall in an asset's market value",
+   "The cost of repairing the asset",
+   "Spreading the cost of an asset over its useful life",
+   "Cash set aside to replace the asset"
+  ],
+  "k": 2,
+  "why": "Depreciation is a cost allocation, not a valuation and not a cash reserve."
+ },
+ {
+  "t": "Accounting",
+  "q": "A dividend declared after the reporting date but before approval of accounts is:",
+  "o": [
+   "Deducted from revenue",
+   "Not a liability at the year end; disclosed in notes",
+   "An expense of the year",
+   "A liability at the year end"
+  ],
+  "k": 1,
+  "why": "No obligation existed at the reporting date."
+ },
+ {
+  "t": "Accounting",
+  "q": "Income earned but not yet received at year end is:",
+  "o": [
+   "A liability",
+   "An expense",
+   "Equity",
+   "An asset (accrued income)"
+  ],
+  "k": 3,
+  "why": "The company has a right to receive it."
+ },
+ {
+  "t": "Treasury",
+  "q": "Taking a 2% discount for paying 50 days early is worth roughly:",
+  "o": [
+   "15% a year",
+   "1% a year",
+   "50% a year",
+   "2% a year"
+  ],
+  "k": 0,
+  "why": "2/98 x 365/50 = about 14.9% a year, so it beats borrowing at lower rates."
+ },
+ {
+  "t": "Accounting",
+  "q": "Starting from the bank statement balance, cheques issued but not presented are:",
+  "o": [
+   "Deducted",
+   "Added",
+   "Ignored",
+   "Shown as income"
+  ],
+  "k": 0,
+  "why": "The bank has not paid them yet, but the books already show the payment."
+ },
+ {
+  "t": "Accounting",
+  "q": "Routine repairs to keep a machine running are:",
+  "o": [
+   "Capital expenditure",
+   "A liability",
+   "Revenue expenditure",
+   "An asset"
+  ],
+  "k": 2,
+  "why": "They maintain the asset, they do not improve it."
+ },
+ {
+  "t": "GST",
+  "q": "Exports of goods are treated under GST as:",
+  "o": [
+   "Exempt supplies",
+   "Zero-rated supplies",
+   "Taxed at 28%",
+   "Non-GST supplies"
+  ],
+  "k": 1,
+  "why": "Zero-rated supplies keep the input credit; exempt supplies lose it."
+ },
+ {
+  "t": "Costing",
+  "q": "A sunk cost is:",
+  "o": [
+   "A future cash outflow",
+   "A variable cost",
+   "A past cost that is irrelevant to future decisions",
+   "An opportunity cost"
+  ],
+  "k": 2,
+  "why": "It cannot be recovered whatever you decide."
+ },
+ {
+  "t": "FP&A",
+  "q": "Gross margin is:",
+  "o": [
+   "(Revenue - cost of goods sold) / revenue",
+   "Revenue / assets",
+   "Net profit / revenue",
+   "EBITDA / revenue"
+  ],
+  "k": 0,
+  "why": "It shows how much each rupee of sales leaves after direct costs."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which event after the year end is an ADJUSTING event?",
+  "o": [
+   "Settlement of a court case that existed at the year end",
+   "A fire that destroys a plant after the year end",
+   "An acquisition agreed after the year end",
+   "A dividend declared after the year end"
+  ],
+  "k": 0,
+  "why": "It gives evidence about a condition that existed at the reporting date."
+ },
+ {
+  "t": "FP&A",
+  "q": "Sensitivity analysis changes:",
+  "o": [
+   "One input at a time to see its effect",
+   "Only tax rates",
+   "Nothing",
+   "All inputs together"
+  ],
+  "k": 0,
+  "why": "Scenario analysis changes several inputs together."
+ },
+ {
+  "t": "Audit",
+  "q": "Materiality in audit means a misstatement that:",
+  "o": [
+   "Management agrees to",
+   "Is above Rs. 1 lakh",
+   "Could influence the decisions of users of the accounts",
+   "The auditor finds"
+  ],
+  "k": 2,
+  "why": "It is a matter of judgement, often set as a % of a benchmark."
+ },
+ {
+  "t": "Accounting",
+  "q": "Fees received in advance for services to be given next year are:",
+  "o": [
+   "An asset",
+   "Income of this year",
+   "A liability (deferred revenue)",
+   "Equity"
+  ],
+  "k": 2,
+  "why": "Until the service is given, the company owes it to the customer."
+ },
+ {
+  "t": "FP&A",
+  "q": "Price-volume-mix analysis explains:",
+  "o": [
+   "Bank reconciliation",
+   "Payroll",
+   "Tax computation",
+   "Why revenue or margin changed against budget or last year"
+  ],
+  "k": 3,
+  "why": "It splits the change into price, volume and product mix effects."
+ },
+ {
+  "t": "Costing",
+  "q": "A favourable material usage variance means:",
+  "o": [
+   "Less material was used than standard for the actual output",
+   "Output fell",
+   "Material was bought cheaper",
+   "More material was used"
+  ],
+  "k": 0,
+  "why": "Production usually explains usage; purchase explains price."
+ },
+ {
+  "t": "Treasury",
+  "q": "A loan covenant is:",
+  "o": [
+   "The repayment date",
+   "The interest rate",
+   "The bank's fee",
+   "A condition in the loan agreement, such as a minimum ratio"
+  ],
+  "k": 3,
+  "why": "Breaching it can let the bank recall the loan."
+ },
+ {
+  "t": "ERP",
+  "q": "Why reverse a wrong document instead of deleting it?",
+  "o": [
+   "Auditors prefer deletion",
+   "Reversal hides the error",
+   "To keep the audit trail",
+   "Deleting is faster"
+  ],
+  "k": 2,
+  "why": "Posted documents are never deleted in an ERP."
+ },
+ {
+  "t": "Tax",
+  "q": "Advance tax is paid:",
+  "o": [
+   "Only after the year ends",
+   "Only by salaried staff",
+   "Only on capital gains",
+   "In instalments during the year"
+  ],
+  "k": 3,
+  "why": "It avoids interest for deferment of tax."
+ },
+ {
+  "t": "Audit",
+  "q": "An adverse opinion means the financial statements:",
+  "o": [
+   "Could not be audited",
+   "Are true and fair",
+   "Have a minor error",
+   "Are materially and pervasively misstated"
+  ],
+  "k": 3,
+  "why": "A disclaimer is when the auditor cannot get enough evidence."
+ },
+ {
+  "t": "Audit",
+  "q": "Searching for unrecorded liabilities tests:",
+  "o": [
+   "Existence",
+   "Completeness",
+   "Rights",
+   "Occurrence"
+  ],
+  "k": 1,
+  "why": "It looks for liabilities that should be in the books but are not."
+ },
+ {
+  "t": "Audit",
+  "q": "Cut-off testing checks that:",
+  "o": [
+   "Cash is counted",
+   "Transactions are recorded in the correct period",
+   "Taxes are paid",
+   "Ledgers are totalled"
+  ],
+  "k": 1,
+  "why": "Typically sales and purchases around the year end."
+ },
+ {
+  "t": "Audit",
+  "q": "Which is a going concern warning sign?",
+  "o": [
+   "Recurring losses and defaults on loan repayments",
+   "Hiring new staff",
+   "A higher dividend",
+   "A new office"
+  ],
+  "k": 0,
+  "why": "The auditor then assesses management's plans and disclosures."
+ },
+ {
+  "t": "Costing",
+  "q": "When output rises, variable cost per unit:",
+  "o": [
+   "Stays the same",
+   "Falls",
+   "Doubles",
+   "Rises"
+  ],
+  "k": 0,
+  "why": "Total variable cost rises; the per-unit cost stays constant."
+ },
+ {
+  "t": "GST",
+  "q": "Which is NOT a condition for claiming input tax credit?",
+  "o": [
+   "Holding a tax invoice",
+   "Receiving the goods or services",
+   "Invoice appearing in GSTR-2B",
+   "Paying the supplier before claiming"
+  ],
+  "k": 3,
+  "why": "Credit can be claimed before payment, but is reversed if the supplier is not paid within 180 days."
+ },
+ {
+  "t": "ERP",
+  "q": "Parking a document means:",
+  "o": [
+   "Posting it twice",
+   "Saving it without posting, for review",
+   "Deleting it",
+   "Archiving it"
+  ],
+  "k": 1,
+  "why": "Another user can check and post it."
+ },
+ {
+  "t": "ERP",
+  "q": "The automatic payment program (F110) is used to:",
+  "o": [
+   "Propose and make vendor payments in a batch",
+   "Close periods",
+   "Raise sales invoices",
+   "Post depreciation"
+  ],
+  "k": 0,
+  "why": "Blocked items are skipped."
+ },
+ {
+  "t": "Costing",
+  "q": "Contribution is:",
+  "o": [
+   "Fixed costs minus variable costs",
+   "Profit plus tax",
+   "Sales minus all costs",
+   "Sales minus variable costs"
+  ],
+  "k": 3,
+  "why": "Contribution covers fixed costs first, then gives profit."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under Ind AS 2, inventory is measured at:",
+  "o": [
+   "Selling price",
+   "Replacement cost",
+   "The lower of cost and net realisable value",
+   "Market value"
+  ],
+  "k": 2,
+  "why": "If stock can only be sold for less than it cost, it is written down to NRV."
+ },
+ {
+  "t": "FP&A",
+  "q": "After-tax cost of debt is:",
+  "o": [
+   "Same as cost of equity",
+   "Interest rate + tax rate",
+   "Interest rate x (1 - tax rate)",
+   "Interest rate / tax rate"
+  ],
+  "k": 2,
+  "why": "Interest is tax deductible."
+ },
+ {
+  "t": "Payroll",
+  "q": "Gratuity on resignation is payable after:",
+  "o": [
+   "3 years",
+   "1 year",
+   "10 years",
+   "5 years of continuous service"
+  ],
+  "k": 3,
+  "why": "The 5-year rule does not apply on death or disablement."
+ },
+ {
+  "t": "Accounting",
+  "q": "An expense incurred but not yet paid at year end is shown as:",
+  "o": [
+   "An asset",
+   "Equity",
+   "Income",
+   "A liability (accrued expense)"
+  ],
+  "k": 3,
+  "why": "The company owes the money, so it is a liability, and the expense is booked in this year."
+ },
+ {
+  "t": "Accounting",
+  "q": "The matching concept says expenses should be recorded:",
+  "o": [
+   "When they are paid",
+   "When the invoice is received",
+   "In the same period as the revenue they help earn",
+   "At the end of the year only"
+  ],
+  "k": 2,
+  "why": "That is why you accrue October electricity in October even if the bill comes in November."
+ },
+ {
+  "t": "Accounting",
+  "q": "What is the first step of the five-step model in Ind AS 115?",
+  "o": [
+   "Allocate the price",
+   "Recognise revenue",
+   "Determine the price",
+   "Identify the contract with the customer"
+  ],
+  "k": 3,
+  "why": "Then: performance obligations, price, allocation, and recognising revenue as each is satisfied."
+ },
+ {
+  "t": "Accounting",
+  "q": "In the indirect method, depreciation is:",
+  "o": [
+   "Deducted from profit",
+   "Ignored",
+   "Added back to profit",
+   "Shown under investing"
+  ],
+  "k": 2,
+  "why": "It reduced profit but used no cash."
+ },
+ {
+  "t": "Accounting",
+  "q": "Recoverable amount under Ind AS 36 is:",
+  "o": [
+   "Original cost",
+   "The lower of the two",
+   "The higher of fair value less costs of disposal and value in use",
+   "Book value"
+  ],
+  "k": 2,
+  "why": "An asset is impaired if its carrying amount exceeds this."
+ },
+ {
+  "t": "Accounting",
+  "q": "A credit note received from a supplier:",
+  "o": [
+   "Is income from sales",
+   "Increases purchases",
+   "Increases the supplier balance",
+   "Reduces the amount owed to the supplier"
+  ],
+  "k": 3,
+  "why": "It is issued for returns, price reductions or overbilling."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which error is NOT revealed by a trial balance?",
+  "o": [
+   "A wrong total in one ledger",
+   "A transaction completely left out of the books",
+   "A debit posted as a credit in one account",
+   "A debit posted without a credit"
+  ],
+  "k": 1,
+  "why": "If both sides are omitted, the trial balance still agrees."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which cost formula is NOT allowed under Ind AS 2?",
+  "o": [
+   "Specific identification for unique items",
+   "Weighted average",
+   "FIFO",
+   "LIFO"
+  ],
+  "k": 3,
+  "why": "Last-in, first-out is not permitted under Ind AS 2 or AS 2."
+ },
+ {
+  "t": "GST",
+  "q": "IGST input credit is used first against:",
+  "o": [
+   "It cannot be used",
+   "SGST only",
+   "CGST only",
+   "IGST, then CGST and SGST"
+  ],
+  "k": 3,
+  "why": "The law requires IGST credit to be used against IGST first."
+ },
+ {
+  "t": "Treasury",
+  "q": "A letter of credit:",
+  "o": [
+   "Is a bank's promise to pay the seller if documents comply",
+   "Is an overdraft",
+   "Is a tax form",
+   "Guarantees product quality"
+  ],
+  "k": 0,
+  "why": "It reduces payment risk in trade."
+ },
+ {
+  "t": "FP&A",
+  "q": "EBITDA excludes:",
+  "o": [
+   "Interest, tax, depreciation and amortisation",
+   "Only tax",
+   "Revenue and cost of sales",
+   "Salaries"
+  ],
+  "k": 0,
+  "why": "It is a rough proxy for operating cash generation."
+ },
+ {
+  "t": "FP&A",
+  "q": "IRR is:",
+  "o": [
+   "Accounting profit / investment",
+   "The discount rate at which NPV is zero",
+   "The payback period",
+   "The bank interest rate"
+  ],
+  "k": 1,
+  "why": "Accept a project if IRR exceeds the cost of capital."
+ },
+ {
+  "t": "Payroll",
+  "q": "Which of these reduces take-home pay but not CTC?",
+  "o": [
+   "Employer PF contribution",
+   "Office rent",
+   "Gratuity provision",
+   "Employee PF deduction"
+  ],
+  "k": 3,
+  "why": "Employee PF comes out of the gross salary."
+ },
+ {
+  "t": "Audit",
+  "q": "An Emphasis of Matter paragraph:",
+  "o": [
+   "Means the opinion is qualified",
+   "Replaces the opinion",
+   "Draws attention to a disclosed matter without modifying the opinion",
+   "Lists all errors"
+  ],
+  "k": 2,
+  "why": "For example, a major uncertainty already disclosed in the notes."
+ },
+ {
+  "t": "Accounting",
+  "q": "Which cost is NOT part of inventory cost under Ind AS 2?",
+  "o": [
+   "Freight to bring goods in",
+   "Purchase price",
+   "Conversion costs",
+   "Selling and distribution costs"
+  ],
+  "k": 3,
+  "why": "Costs to sell are expensed. Only costs to bring stock to its present location and condition go in."
+ },
+ {
+  "t": "Payroll",
+  "q": "Professional tax is levied by:",
+  "o": [
+   "The central government",
+   "State governments",
+   "Municipal banks",
+   "EPFO"
+  ],
+  "k": 1,
+  "why": "Rates and slabs differ by state."
+ },
+ {
+  "t": "Accounting",
+  "q": "At year end, a USD trade payable is translated at:",
+  "o": [
+   "The closing exchange rate",
+   "The rate on payment date",
+   "The average rate for the year",
+   "The rate on the invoice date"
+  ],
+  "k": 0,
+  "why": "Monetary items are restated at the closing rate and the difference goes to P&L (Ind AS 21)."
+ },
+ {
+  "t": "Costing",
+  "q": "Margin of safety is:",
+  "o": [
+   "Profit minus tax",
+   "Fixed cost minus variable cost",
+   "Sales minus contribution",
+   "Actual sales minus break-even sales"
+  ],
+  "k": 3,
+  "why": "It shows how far sales can fall before losses start."
+ },
+ {
+  "t": "Costing",
+  "q": "If production exceeds sales, absorption costing profit is:",
+  "o": [
+   "Equal",
+   "Lower",
+   "Higher than marginal costing profit",
+   "Always zero"
+  ],
+  "k": 2,
+  "why": "Part of fixed overhead is carried forward in closing stock."
+ },
+ {
+  "t": "Accounting",
+  "q": "Goodwill from an acquisition under Ind AS is:",
+  "o": [
+   "Amortised over 10 years",
+   "Revalued upwards yearly",
+   "Not amortised, but tested for impairment every year",
+   "Written off at once"
+  ],
+  "k": 2,
+  "why": "Ind AS 103 and Ind AS 36 require an annual impairment test."
+ },
+ {
+  "t": "ERP",
+  "q": "A reconciliation account in SAP:",
+  "o": [
+   "Is used for payroll",
+   "Holds GST",
+   "Is a bank account",
+   "Links a subledger to the G/L and cannot be posted to directly"
+  ],
+  "k": 3,
+  "why": "Vendor or customer postings update it automatically."
+ },
+ {
+  "t": "FP&A",
+  "q": "Capital budgeting decisions are about:",
+  "o": [
+   "Daily cash",
+   "Salary hikes",
+   "Petty cash",
+   "Long-term investments such as new plants"
+  ],
+  "k": 3,
+  "why": "They use NPV, IRR and payback."
+ },
+ {
+  "t": "Tax",
+  "q": "For the person whose tax was deducted, TDS is:",
+  "o": [
+   "A credit against their own tax liability",
+   "An extra tax",
+   "A penalty",
+   "Lost forever"
+  ],
+  "k": 0,
+  "why": "It is adjusted when they file their return, if it shows against their PAN."
+ },
+ {
+  "t": "Costing",
+  "q": "Break-even point in units is:",
+  "o": [
+   "Sales / fixed costs",
+   "Fixed costs / contribution per unit",
+   "Variable cost / contribution",
+   "Fixed costs / selling price"
+  ],
+  "k": 1,
+  "why": "At break-even, total contribution equals fixed costs."
+ },
+ {
+  "t": "GST",
+  "q": "A supply within the same state attracts:",
+  "o": [
+   "Only CGST",
+   "IGST",
+   "CGST + SGST (or UTGST)",
+   "Customs duty"
+  ],
+  "k": 2,
+  "why": "Intra-state supplies attract central and state tax in equal halves."
+ },
+ {
+  "t": "Treasury",
+  "q": "If the rupee weakens against the dollar, an importer's rupee cost:",
+  "o": [
+   "Rises",
+   "Stays the same",
+   "Falls",
+   "Becomes zero"
+  ],
+  "k": 0,
+  "why": "More rupees are needed for each dollar."
+ },
+ {
+  "t": "FP&A",
+  "q": "A revenue variance is favourable when:",
+  "o": [
+   "Actual revenue is below budget",
+   "Costs are above budget",
+   "The budget is late",
+   "Actual revenue is above budget"
+  ],
+  "k": 3,
+  "why": "For costs it is the opposite: below budget is favourable."
+ },
+ {
+  "t": "Costing",
+  "q": "With one scarce resource, rank products by:",
+  "o": [
+   "Profit per unit",
+   "Contribution per unit of the scarce resource",
+   "Contribution per unit",
+   "Selling price"
+  ],
+  "k": 1,
+  "why": "This gets the most profit from the limiting factor."
+ },
+ {
+  "t": "Audit",
+  "q": "External confirmation of trade receivables mainly gives evidence of:",
+  "o": [
+   "Presentation",
+   "Completeness",
+   "Existence",
+   "Valuation only"
+  ],
+  "k": 2,
+  "why": "The customer confirms the balance exists."
+ },
+ {
+  "t": "Tax",
+  "q": "Who deducts TDS?",
+  "o": [
+   "The payer",
+   "The auditor",
+   "The payee",
+   "The bank"
+  ],
+  "k": 0,
+  "why": "The payer deducts tax at source and deposits it with the government."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under the indirect method, an increase in trade receivables:",
+  "o": [
+   "Has no effect",
+   "Goes under financing",
+   "Is added to profit",
+   "Is deducted from profit"
+  ],
+  "k": 3,
+  "why": "Sales were booked but cash was not received."
+ },
+ {
+  "t": "Accounting",
+  "q": "Working capital is:",
+  "o": [
+   "Total assets minus equity",
+   "Current assets minus current liabilities",
+   "Fixed assets plus inventory",
+   "Cash minus loans"
+  ],
+  "k": 1,
+  "why": "It shows short-term liquidity."
+ },
+ {
+  "t": "Audit",
+  "q": "Sampling risk is the risk that:",
+  "o": [
+   "The sample is lost",
+   "The conclusion from a sample differs from testing the whole population",
+   "The client refuses",
+   "Accounts are late"
+  ],
+  "k": 1,
+  "why": "Larger or better-designed samples reduce it."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under the accrual basis, when is revenue recognised?",
+  "o": [
+   "Only at the year end",
+   "Only when cash is received",
+   "When the customer places the order",
+   "When it is earned, whether or not cash is received"
+  ],
+  "k": 3,
+  "why": "Accrual accounting records income when earned and expenses when incurred, not when cash moves."
+ },
+ {
+  "t": "Audit",
+  "q": "Segregation of duties means:",
+  "o": [
+   "Dividing salaries",
+   "Everyone does every job",
+   "The same person should not authorise, record and pay",
+   "Only the CFO approves"
+  ],
+  "k": 2,
+  "why": "It reduces the risk of fraud and error."
+ },
+ {
+  "t": "ERP",
+  "q": "A down payment to a vendor is posted in SAP as a:",
+  "o": [
+   "Sales invoice",
+   "Normal expense",
+   "Special G/L transaction",
+   "Bank charge"
+  ],
+  "k": 2,
+  "why": "It sits separately until the invoice arrives and is cleared."
+ },
+ {
+  "t": "GST",
+  "q": "An e-way bill is needed for:",
+  "o": [
+   "Every service invoice",
+   "Bank transfers",
+   "Salary payments",
+   "Movement of goods above a value limit"
+  ],
+  "k": 3,
+  "why": "It tracks goods in transit."
+ },
+ {
+  "t": "Accounting",
+  "q": "Accumulated depreciation is shown:",
+  "o": [
+   "As a liability",
+   "As a deduction from the asset's cost",
+   "Under equity",
+   "As an expense of the year"
+  ],
+  "k": 1,
+  "why": "It is a contra-asset account."
+ },
+ {
+  "t": "Costing",
+  "q": "With spare capacity, a special order should be accepted if its price is above:",
+  "o": [
+   "Normal selling price",
+   "Fixed cost per unit",
+   "Variable cost per unit",
+   "Full cost per unit"
+  ],
+  "k": 2,
+  "why": "Fixed costs do not change, so any price above variable cost adds profit."
+ },
+ {
+  "t": "FP&A",
+  "q": "Zero-based budgeting means:",
+  "o": [
+   "Every expense is justified from zero each period",
+   "Budget is set to zero",
+   "Last year plus inflation",
+   "Only capital spending is budgeted"
+  ],
+  "k": 0,
+  "why": "It challenges every cost instead of rolling last year forward."
+ },
+ {
+  "t": "Accounting",
+  "q": "Deferred tax arises from:",
+  "o": [
+   "Tax paid late",
+   "Permanent differences",
+   "Advance tax",
+   "Temporary differences between book value and tax base"
+  ],
+  "k": 3,
+  "why": "Permanent differences never reverse, so they create no deferred tax."
+ },
+ {
+  "t": "ERP",
+  "q": "A three-way match compares:",
+  "o": [
+   "Invoice, payment and bank",
+   "Budget, actual and forecast",
+   "Purchase order, goods receipt and invoice",
+   "PAN, GST and TAN"
+  ],
+  "k": 2,
+  "why": "Differences block the invoice for payment."
+ },
+ {
+  "t": "FP&A",
+  "q": "A driver-based forecast builds numbers from:",
+  "o": [
+   "Random estimates",
+   "Operational drivers such as volume x price",
+   "Last year plus 10%",
+   "Bank statements only"
+  ],
+  "k": 1,
+  "why": "It links the forecast to how the business actually works."
+ },
+ {
+  "t": "FP&A",
+  "q": "Days sales outstanding is:",
+  "o": [
+   "Payables / purchases x days",
+   "Receivables / revenue x number of days",
+   "Inventory / COGS x days",
+   "Revenue / receivables"
+  ],
+  "k": 1,
+  "why": "Lower DSO means faster collection."
+ },
+ {
+  "t": "GST",
+  "q": "GSTR-1 contains:",
+  "o": [
+   "Payroll details",
+   "Details of outward supplies",
+   "Input credit claims only",
+   "Annual audit report"
+  ],
+  "k": 1,
+  "why": "GSTR-3B is the summary return with payment."
+ },
+ {
+  "t": "FP&A",
+  "q": "Interest coverage ratio is:",
+  "o": [
+   "Debt / equity",
+   "Net profit / interest",
+   "EBIT / interest expense",
+   "Interest / revenue"
+  ],
+  "k": 2,
+  "why": "It shows how comfortably profits cover interest."
+ },
+ {
+  "t": "GST",
+  "q": "A GST credit note issued by a supplier:",
+  "o": [
+   "Reduces the supplier's output tax, within the time limit",
+   "Has no GST effect",
+   "Is filed only annually",
+   "Increases output tax"
+  ],
+  "k": 0,
+  "why": "It must be declared by 30 November after the year end, or the annual return date if earlier."
+ },
+ {
+  "t": "Accounting",
+  "q": "In a cash flow statement, buying a machine is:",
+  "o": [
+   "A financing activity",
+   "An investing activity",
+   "An operating activity",
+   "Not shown"
+  ],
+  "k": 1,
+  "why": "Purchase and sale of long-term assets are investing cash flows."
+ },
+ {
+  "t": "Accounting",
+  "q": "Under Ind AS 116, a lessee usually recognises:",
+  "o": [
+   "Only rent expense",
+   "Nothing until the lease ends",
+   "Only a lease liability",
+   "A right-of-use asset and a lease liability"
+  ],
+  "k": 3,
+  "why": "Most leases come on the balance sheet. Short-term and low-value leases can be exempt."
+ },
+ {
+  "t": "Costing",
+  "q": "Idle time variance is always:",
+  "o": [
+   "Zero",
+   "Favourable",
+   "Either",
+   "Adverse"
+  ],
+  "k": 3,
+  "why": "Paid hours with no work only cost money."
+ },
+ {
+  "t": "Accounting",
+  "q": "A bad debt written off earlier is recovered. The recovery is:",
+  "o": [
+   "Income",
+   "Added to the customer's balance",
+   "A liability",
+   "Deducted from sales"
+  ],
+  "k": 0,
+  "why": "Credit bad debts recovered, debit bank."
+ },
+ {
+  "t": "FP&A",
+  "q": "A project with a positive NPV:",
+  "o": [
+   "Has payback under 1 year",
+   "Earns more than the required rate of return",
+   "Has zero risk",
+   "Loses money"
+  ],
+  "k": 1,
+  "why": "It adds value at the chosen discount rate."
+ },
+ {
+  "t": "Audit",
+  "q": "Vouching from the ledger to source documents mainly tests:",
+  "o": [
+   "Classification",
+   "Occurrence",
+   "Presentation",
+   "Completeness"
+  ],
+  "k": 1,
+  "why": "It checks recorded entries actually happened."
+ },
+ {
+  "t": "FP&A",
+  "q": "A business with high operating leverage:",
+  "o": [
+   "Has high debt",
+   "Pays no tax",
+   "Sees profit change sharply when sales change",
+   "Has little fixed cost"
+  ],
+  "k": 2,
+  "why": "High fixed costs magnify the effect of sales changes on profit."
+ },
+ {
+  "t": "Audit",
+  "q": "Tracing from source documents to the ledger mainly tests:",
+  "o": [
+   "Occurrence",
+   "Valuation",
+   "Existence",
+   "Completeness"
+  ],
+  "k": 3,
+  "why": "It checks real transactions were all recorded."
+ },
+ {
+  "t": "FP&A",
+  "q": "A rolling forecast:",
+  "o": [
+   "Never changes",
+   "Adds a new period as each period ends, keeping a fixed horizon",
+   "Covers only one month",
+   "Is made once a year"
+  ],
+  "k": 1,
+  "why": "For example, always looking 12 months ahead."
+ },
+ {
+  "t": "Treasury",
+  "q": "Liquidity risk is the risk of:",
+  "o": [
+   "Low profit",
+   "Higher tax",
+   "Losing a customer",
+   "Not having enough cash to pay obligations on time"
+  ],
+  "k": 3,
+  "why": "A profitable company can still fail if it runs out of cash."
+ },
+ {
+  "t": "Costing",
+  "q": "Economic order quantity balances:",
+  "o": [
+   "Purchase price and selling price",
+   "Fixed and sunk costs",
+   "Labour and material",
+   "Ordering costs and holding costs"
+  ],
+  "k": 3,
+  "why": "EOQ is where their total is lowest."
+ },
+ {
+  "t": "Accounting",
+  "q": "A suspense account is used to:",
+  "o": [
+   "Hold a difference temporarily until the error is found",
+   "Record capital",
+   "Store cash",
+   "Record doubtful debts"
+  ],
+  "k": 0,
+  "why": "It should be cleared once the error is located."
+ },
+ {
+  "t": "FP&A",
+  "q": "A flexible budget:",
+  "o": [
+   "Is set by the bank",
+   "Adjusts to the actual level of activity",
+   "Ignores variable costs",
+   "Never changes"
+  ],
+  "k": 1,
+  "why": "It separates volume effects from efficiency and price effects."
+ },
+ {
+  "t": "FP&A",
+  "q": "The quick ratio excludes:",
+  "o": [
+   "Bank balances",
+   "Receivables",
+   "Inventory",
+   "Cash"
+  ],
+  "k": 2,
+  "why": "Inventory may take time to turn into cash."
+ },
+ {
+  "t": "Accounting",
+  "q": "The short-term lease exemption in Ind AS 116 applies to leases of:",
+  "o": [
+   "24 months or less",
+   "Any length if rent is small",
+   "12 months or less",
+   "Up to 5 years"
+  ],
+  "k": 2,
+  "why": "A lessee may expense such leases straight-line instead of recognising an asset and liability."
+ },
+ {
+  "t": "Audit",
+  "q": "Physical verification of inventory mainly tests:",
+  "o": [
+   "Revenue",
+   "Valuation",
+   "Existence",
+   "Completeness of liabilities"
+  ],
+  "k": 2,
+  "why": "Valuation needs cost and NRV checks too."
+ },
+ {
+  "t": "FP&A",
+  "q": "An increase in working capital:",
+  "o": [
+   "Reduces cash flow",
+   "Has no effect on cash",
+   "Increases profit",
+   "Increases cash flow"
+  ],
+  "k": 0,
+  "why": "More cash is tied up in stock and receivables."
+ }
+]
