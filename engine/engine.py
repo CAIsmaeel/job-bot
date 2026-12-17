@@ -262,7 +262,7 @@ def _browser_headers(profile, url=None, is_api=False):
         hdr["Sec-Fetch-Mode"] = "navigate"
         hdr["Sec-Fetch-Site"] = "none"
         hdr["Sec-Fetch-User"] = "?1"
-  return hdr
+return hdr
   def _make_session(profile):
     imp = profile[0]
     if HAS_CFFI:
