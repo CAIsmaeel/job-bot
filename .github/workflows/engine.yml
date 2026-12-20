@@ -4,17 +4,13 @@ name: engine
 # Separate from the personal job bot (bot.py / run.yml), which it does not touch.
 on:
   schedule:
-    - cron: "23 1-17 * * *"   # every hour, about 6:53 AM to 10:53 PM India time
+    - cron: "23 1-17 * * *"   # every hour, about 6:53 AM to 10:53 PM India time (GitHub often skips scheduled runs, so more chances)
   workflow_dispatch:
     inputs:
       test_post:
         description: "Post 3 sample jobs to the channel in the current format"
         type: boolean
         default: false
-      enable_browser:
-        description: "Enable free headless Chromium fallback (Option A) for JS/Cloudflare challenges"
-        type: boolean
-        default: true
 permissions:
   contents: write
 concurrency:
@@ -23,21 +19,13 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install core HTTP + TLS impersonation stack
-        run: pip install --upgrade requests curl_cffi
-      - name: Install optional free headless browser fallback (Patchright)
-        continue-on-error: true
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.enable_browser != false }}
-        run: |
-          pip install patchright
-          python -m patchright install chromium
-          python -m patchright install-deps chromium || true
+      - run: pip install requests
       - name: Load last results (data branch)
         run: |
           git fetch -q --depth=1 origin data 2>/dev/null && git checkout origin/data -- engine/out 2>/dev/null || echo "no data branch yet, using main copy"
@@ -47,13 +35,6 @@ jobs:
           TG_CHANNEL_ID: ${{ secrets.TG_CHANNEL_ID }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
-          # Optional future secrets (100% inactive unless you add them in GitHub Secrets)
-          PROXY_URL: ${{ secrets.PROXY_URL }}
-          FLARESOLVERR_URL: ${{ secrets.FLARESOLVERR_URL }}
-          UNLOCKER_PROVIDER: ${{ secrets.UNLOCKER_PROVIDER }}
-          UNLOCKER_API_KEY: ${{ secrets.UNLOCKER_API_KEY }}
-          ENABLE_BROWSER: ${{ (github.event_name == 'workflow_dispatch' && inputs.enable_browser == false) && '0' || '1' }}
-          BROWSER_MAX_PAGES: "30"
           BRAND_NAME: ${{ vars.BRAND_NAME }}
           SITE_URL: ${{ vars.SITE_URL || 'https://finrehearse.pages.dev' }}
           SIMULATOR_URL: ${{ vars.SIMULATOR_URL || 'https://finrehearse.pages.dev/app/' }}

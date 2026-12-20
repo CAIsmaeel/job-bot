@@ -1,5 +1,5 @@
 name: probe
-# Dry run to find out why companies give 0 jobs (shows exact WAF/CAPTCHA block reason). Posts nothing to Telegram.
+# Dry run to find out why companies give 0 jobs. Posts nothing to Telegram, changes no data.
 on:
   workflow_dispatch:
     inputs:
@@ -11,10 +11,6 @@ on:
         description: "Only the first N companies (0 = all)"
         required: false
         default: "0"
-      enable_browser:
-        description: "Enable free headless Chromium fallback (Option A) during probe"
-        type: boolean
-        default: true
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -24,30 +20,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install core HTTP + TLS impersonation stack
-        run: pip install --upgrade requests curl_cffi
-      - name: Install optional free headless browser fallback (Patchright)
-        continue-on-error: true
-        if: ${{ inputs.enable_browser != false }}
-        run: |
-          pip install patchright
-          python -m patchright install chromium
-          python -m patchright install-deps chromium || true
+      - run: pip install requests
       - name: Load last results (data branch)
         run: git fetch -q --depth=1 origin data && git checkout origin/data -- engine/out || true
       - name: Probe
         env:
           PROBE_NAMES: ${{ inputs.names }}
           PROBE_LIMIT: ${{ inputs.limit }}
-          PROXY_URL: ${{ secrets.PROXY_URL }}
-          FLARESOLVERR_URL: ${{ secrets.FLARESOLVERR_URL }}
-          UNLOCKER_PROVIDER: ${{ secrets.UNLOCKER_PROVIDER }}
-          UNLOCKER_API_KEY: ${{ secrets.UNLOCKER_API_KEY }}
-          ENABLE_BROWSER: ${{ inputs.enable_browser == false && '0' || '1' }}
-          BROWSER_MAX_PAGES: "40"
         run: python engine/probe.py
       - uses: actions/upload-artifact@v4
         with:
           name: probe
           path: engine/out/probe.json
-          
